@@ -88,7 +88,7 @@ cat benchmark/results.tsv
 cat benchmark/correctness.txt
 ```
 When I ran it, orfm-rs was the winner by ~5% in walltime:
-```
+
 | tool | replicate | wall_clock_s | max_rss_kb |
 |------|-----------|--------------|------------|
 | orfm_c | 1 | 2.11 | 16088 |
@@ -97,7 +97,6 @@ When I ran it, orfm-rs was the winner by ~5% in walltime:
 | orfm_rs | 2 | 2.0 | 16116 |
 | orfm_c | 3 | 2.12 | 16164 |
 | orfm_rs | 3 | 2.02 | 16148 |
-```
 
 Requires the C OrfM binary at `~/git/OrfM/orfm` (this path can be changed in the Snakefile).
 
